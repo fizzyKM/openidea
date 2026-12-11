@@ -1,0 +1,16 @@
+[package]
+name = "ide"
+description = "OpenIDEA's native GPUI frontend"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "openidea-gpui"
+path = "src/main.rs"
+
+[dependencies]
+gpui.workspace = true
+gpui_platform.workspace = true
+ide-core.workspace = true
+ide-vfs.workspace = true

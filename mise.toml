@@ -16,6 +16,10 @@ run = "pnpm tauri dev"
 description = "Launch the desktop app with the global Tauri API enabled"
 run = "pnpm dev:app"
 
+[tasks."dev:gpui"]
+description = "Launch the native GPUI frontend beside the Tauri app"
+run = "pnpm dev:gpui"
+
 [tasks.build]
 description = "Typecheck, bundle and verify the frontend"
 run = "pnpm build"

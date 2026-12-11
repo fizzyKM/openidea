@@ -119,6 +119,9 @@ Shared agent skills live in `.agents/skills/` (`.claude/skills/` links to them):
 - `pnpm tauri dev` — run the app with worktree isolation. Use Node 22.22.2 or later on the 22.x line.
   `pnpm dev:app` also enables the global Tauri API. `pnpm dev:status` reports
   this worktree's running MCP bridges and actual ports.
+- `pnpm dev:gpui [project]` (or `mise run dev:gpui`) — run the native GPUI frontend in `crates/ide`;
+  it starts no Vite server or MCP bridge, so it can run beside `pnpm dev:app`. `--theme light|dark`,
+  `--no-build`, `--release`; see `crates/ide/README.md`.
 - `pnpm build` — typecheck + bundle frontend.
 - `pnpm dogfood:local [--build-only]` (or `mise run dogfood:local`) — build and locally install the grey-icon dogfood desktop app sharing release settings and data.
 - `pnpm dogfood:remote <remote_name> [--restart | --no-restart] [--clean]` (or `mise run dogfood:remote <remote_name>`) — sync backend sources to a host from **Tools › SSH Configurations**, build `openidea-server`, and stage it for Remote Development.
